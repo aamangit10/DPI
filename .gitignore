@@ -1,0 +1,20 @@
+# Compiled binaries and executables
+/dpi_engine
+/dpi_engine.exe
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.suo
+
+# Build and project files
+build/
+out/
+bin/
+.vs/
+CMakeSettings.json
+*.user
+
+# Generated PCAP outputs
+/output.pcap
